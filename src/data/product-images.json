@@ -1,0 +1,802 @@
+{
+  "EL-SPH-001": [
+    {
+      "src": "/images/products/el-sph-001-1.svg",
+      "alt": "Novix Pro 5G (Midnight Blue)"
+    },
+    {
+      "src": "/images/products/el-sph-001-2.svg",
+      "alt": "Novix Pro 5G (Midnight Blue) – key features"
+    }
+  ],
+  "EL-SPH-002": [
+    {
+      "src": "/images/products/el-sph-002-1.svg",
+      "alt": "Novix Lite 5G (Mint Green)"
+    },
+    {
+      "src": "/images/products/el-sph-002-2.svg",
+      "alt": "Novix Lite 5G (Mint Green) – key features"
+    }
+  ],
+  "EL-LAP-001": [
+    {
+      "src": "/images/products/el-lap-001-1.svg",
+      "alt": "Corvex AirBook 14 (16 GB RAM, 512 GB SSD)"
+    },
+    {
+      "src": "/images/products/el-lap-001-2.svg",
+      "alt": "Corvex AirBook 14 (16 GB RAM, 512 GB SSD) – key features"
+    }
+  ],
+  "EL-LAP-002": [
+    {
+      "src": "/images/products/el-lap-002-1.svg",
+      "alt": "Corvex Forge 15 Gaming Laptop (16 GB RAM, 1 TB SSD, 6 GB GPU)"
+    },
+    {
+      "src": "/images/products/el-lap-002-2.svg",
+      "alt": "Corvex Forge 15 Gaming Laptop (16 GB RAM, 1 TB SSD, 6 GB GPU) – key features"
+    }
+  ],
+  "EL-HPH-001": [
+    {
+      "src": "/images/products/el-hph-001-1.svg",
+      "alt": "Auralis Pulse ANC Wireless Headphones"
+    },
+    {
+      "src": "/images/products/el-hph-001-2.svg",
+      "alt": "Auralis Pulse ANC Wireless Headphones – key features"
+    }
+  ],
+  "EL-HPH-002": [
+    {
+      "src": "/images/products/el-hph-002-1.svg",
+      "alt": "Auralis Buds Air True Wireless Earbuds"
+    },
+    {
+      "src": "/images/products/el-hph-002-2.svg",
+      "alt": "Auralis Buds Air True Wireless Earbuds – key features"
+    }
+  ],
+  "EL-SPK-001": [
+    {
+      "src": "/images/products/el-spk-001-1.svg",
+      "alt": "Boomtide Wave 20W Portable Bluetooth Speaker"
+    },
+    {
+      "src": "/images/products/el-spk-001-2.svg",
+      "alt": "Boomtide Wave 20W Portable Bluetooth Speaker – key features"
+    }
+  ],
+  "EL-SPK-002": [
+    {
+      "src": "/images/products/el-spk-002-1.svg",
+      "alt": "Boomtide Party Max 60W Speaker with RGB Lights"
+    },
+    {
+      "src": "/images/products/el-spk-002-2.svg",
+      "alt": "Boomtide Party Max 60W Speaker with RGB Lights – key features"
+    }
+  ],
+  "EL-SWT-001": [
+    {
+      "src": "/images/products/el-swt-001-1.svg",
+      "alt": "Chronofit Active 2 Smartwatch with Bluetooth Calling"
+    },
+    {
+      "src": "/images/products/el-swt-001-2.svg",
+      "alt": "Chronofit Active 2 Smartwatch with Bluetooth Calling – key features"
+    }
+  ],
+  "EL-SWT-002": [
+    {
+      "src": "/images/products/el-swt-002-1.svg",
+      "alt": "Chronofit Luxe Round AMOLED Smartwatch (Mesh Strap)"
+    },
+    {
+      "src": "/images/products/el-swt-002-2.svg",
+      "alt": "Chronofit Luxe Round AMOLED Smartwatch (Mesh Strap) – key features"
+    }
+  ],
+  "EL-KBD-001": [
+    {
+      "src": "/images/products/el-kbd-001-1.svg",
+      "alt": "Tactyl K87 Hot-Swappable Mechanical Keyboard"
+    },
+    {
+      "src": "/images/products/el-kbd-001-2.svg",
+      "alt": "Tactyl K87 Hot-Swappable Mechanical Keyboard – key features"
+    }
+  ],
+  "EL-KBD-002": [
+    {
+      "src": "/images/products/el-kbd-002-1.svg",
+      "alt": "Tactyl Slim Wireless Keyboard and Mouse Combo"
+    },
+    {
+      "src": "/images/products/el-kbd-002-2.svg",
+      "alt": "Tactyl Slim Wireless Keyboard and Mouse Combo – key features"
+    }
+  ],
+  "EL-ACC-001": [
+    {
+      "src": "/images/products/el-acc-001-1.svg",
+      "alt": "Tactyl Glide Silent Wireless Mouse"
+    },
+    {
+      "src": "/images/products/el-acc-001-2.svg",
+      "alt": "Tactyl Glide Silent Wireless Mouse – key features"
+    }
+  ],
+  "EL-ACC-002": [
+    {
+      "src": "/images/products/el-acc-002-1.svg",
+      "alt": "Tactyl 7-in-1 USB-C Hub with 4K HDMI and 100W PD"
+    },
+    {
+      "src": "/images/products/el-acc-002-2.svg",
+      "alt": "Tactyl 7-in-1 USB-C Hub with 4K HDMI and 100W PD – key features"
+    }
+  ],
+  "EL-PWB-001": [
+    {
+      "src": "/images/products/el-pwb-001-1.svg",
+      "alt": "Wattly 20000mAh 22.5W Fast Charging Power Bank"
+    },
+    {
+      "src": "/images/products/el-pwb-001-2.svg",
+      "alt": "Wattly 20000mAh 22.5W Fast Charging Power Bank – key features"
+    }
+  ],
+  "EL-PWB-002": [
+    {
+      "src": "/images/products/el-pwb-002-1.svg",
+      "alt": "Wattly MagCharge 10000mAh Slim Wireless Power Bank"
+    },
+    {
+      "src": "/images/products/el-pwb-002-2.svg",
+      "alt": "Wattly MagCharge 10000mAh Slim Wireless Power Bank – key features"
+    }
+  ],
+  "EL-CAM-001": [
+    {
+      "src": "/images/products/el-cam-001-1.svg",
+      "alt": "Lumora Z50 Mirrorless Camera with 15–45 mm Lens"
+    },
+    {
+      "src": "/images/products/el-cam-001-2.svg",
+      "alt": "Lumora Z50 Mirrorless Camera with 15–45 mm Lens – key features"
+    }
+  ],
+  "EL-CAM-002": [
+    {
+      "src": "/images/products/el-cam-002-1.svg",
+      "alt": "Lumora Action 4K60 Waterproof Camera"
+    },
+    {
+      "src": "/images/products/el-cam-002-2.svg",
+      "alt": "Lumora Action 4K60 Waterproof Camera – key features"
+    }
+  ],
+  "EL-HOM-001": [
+    {
+      "src": "/images/products/el-hom-001-1.svg",
+      "alt": "Domora 43-inch 4K Ultra HD Smart LED TV"
+    },
+    {
+      "src": "/images/products/el-hom-001-2.svg",
+      "alt": "Domora 43-inch 4K Ultra HD Smart LED TV – key features"
+    }
+  ],
+  "EL-HOM-002": [
+    {
+      "src": "/images/products/el-hom-002-1.svg",
+      "alt": "Domora AX3000 Dual-Band Wi-Fi 6 Router"
+    },
+    {
+      "src": "/images/products/el-hom-002-2.svg",
+      "alt": "Domora AX3000 Dual-Band Wi-Fi 6 Router – key features"
+    }
+  ],
+  "CL-MSH-001": [
+    {
+      "src": "/images/products/cl-msh-001-1.svg",
+      "alt": "Loomcraft Men's Slim Fit Oxford Cotton Shirt (Sky Blue)"
+    },
+    {
+      "src": "/images/products/cl-msh-001-2.svg",
+      "alt": "Loomcraft Men's Slim Fit Oxford Cotton Shirt (Sky Blue) – key features"
+    }
+  ],
+  "CL-MSH-002": [
+    {
+      "src": "/images/products/cl-msh-002-1.svg",
+      "alt": "Loomcraft Men's Checked Flannel Shirt (Olive and Navy)"
+    },
+    {
+      "src": "/images/products/cl-msh-002-2.svg",
+      "alt": "Loomcraft Men's Checked Flannel Shirt (Olive and Navy) – key features"
+    }
+  ],
+  "CL-WTP-001": [
+    {
+      "src": "/images/products/cl-wtp-001-1.svg",
+      "alt": "Aarna Women's Ruffle Sleeve Georgette Top (Dusty Rose)"
+    },
+    {
+      "src": "/images/products/cl-wtp-001-2.svg",
+      "alt": "Aarna Women's Ruffle Sleeve Georgette Top (Dusty Rose) – key features"
+    }
+  ],
+  "CL-WTP-002": [
+    {
+      "src": "/images/products/cl-wtp-002-1.svg",
+      "alt": "Aarna Women's Printed Cotton Straight Kurti (Indigo)"
+    },
+    {
+      "src": "/images/products/cl-wtp-002-2.svg",
+      "alt": "Aarna Women's Printed Cotton Straight Kurti (Indigo) – key features"
+    }
+  ],
+  "CL-JNS-001": [
+    {
+      "src": "/images/products/cl-jns-001-1.svg",
+      "alt": "Indigo Loom Men's Slim Fit Stretch Jeans (Dark Indigo)"
+    },
+    {
+      "src": "/images/products/cl-jns-001-2.svg",
+      "alt": "Indigo Loom Men's Slim Fit Stretch Jeans (Dark Indigo) – key features"
+    }
+  ],
+  "CL-JNS-002": [
+    {
+      "src": "/images/products/cl-jns-002-1.svg",
+      "alt": "Indigo Loom Women's High-Rise Straight Jeans (Light Wash)"
+    },
+    {
+      "src": "/images/products/cl-jns-002-2.svg",
+      "alt": "Indigo Loom Women's High-Rise Straight Jeans (Light Wash) – key features"
+    }
+  ],
+  "CL-TSH-001": [
+    {
+      "src": "/images/products/cl-tsh-001-1.svg",
+      "alt": "Urban Thread Men's Organic Cotton Crew Neck T-Shirt (Black)"
+    },
+    {
+      "src": "/images/products/cl-tsh-001-2.svg",
+      "alt": "Urban Thread Men's Organic Cotton Crew Neck T-Shirt (Black) – key features"
+    }
+  ],
+  "CL-TSH-002": [
+    {
+      "src": "/images/products/cl-tsh-002-1.svg",
+      "alt": "Urban Thread Women's Oversized Graphic T-Shirt (Off-White)"
+    },
+    {
+      "src": "/images/products/cl-tsh-002-2.svg",
+      "alt": "Urban Thread Women's Oversized Graphic T-Shirt (Off-White) – key features"
+    }
+  ],
+  "CL-DRS-001": [
+    {
+      "src": "/images/products/cl-drs-001-1.svg",
+      "alt": "Velora Women's Floral Wrap Midi Dress (Navy)"
+    },
+    {
+      "src": "/images/products/cl-drs-001-2.svg",
+      "alt": "Velora Women's Floral Wrap Midi Dress (Navy) – key features"
+    }
+  ],
+  "CL-DRS-002": [
+    {
+      "src": "/images/products/cl-drs-002-1.svg",
+      "alt": "Velora Women's Tiered Cotton Maxi Dress (Emerald)"
+    },
+    {
+      "src": "/images/products/cl-drs-002-2.svg",
+      "alt": "Velora Women's Tiered Cotton Maxi Dress (Emerald) – key features"
+    }
+  ],
+  "CL-HOD-001": [
+    {
+      "src": "/images/products/cl-hod-001-1.svg",
+      "alt": "Trailborn Unisex Fleece Pullover Hoodie (Charcoal)"
+    },
+    {
+      "src": "/images/products/cl-hod-001-2.svg",
+      "alt": "Trailborn Unisex Fleece Pullover Hoodie (Charcoal) – key features"
+    }
+  ],
+  "CL-HOD-002": [
+    {
+      "src": "/images/products/cl-hod-002-1.svg",
+      "alt": "Trailborn Men's Full-Zip Hoodie (Navy)"
+    },
+    {
+      "src": "/images/products/cl-hod-002-2.svg",
+      "alt": "Trailborn Men's Full-Zip Hoodie (Navy) – key features"
+    }
+  ],
+  "CL-JKT-001": [
+    {
+      "src": "/images/products/cl-jkt-001-1.svg",
+      "alt": "Trailborn Men's Lightweight Quilted Puffer Jacket (Black)"
+    },
+    {
+      "src": "/images/products/cl-jkt-001-2.svg",
+      "alt": "Trailborn Men's Lightweight Quilted Puffer Jacket (Black) – key features"
+    }
+  ],
+  "CL-JKT-002": [
+    {
+      "src": "/images/products/cl-jkt-002-1.svg",
+      "alt": "Indigo Loom Unisex Classic Denim Jacket (Mid Blue)"
+    },
+    {
+      "src": "/images/products/cl-jkt-002-2.svg",
+      "alt": "Indigo Loom Unisex Classic Denim Jacket (Mid Blue) – key features"
+    }
+  ],
+  "CL-SHO-001": [
+    {
+      "src": "/images/products/cl-sho-001-1.svg",
+      "alt": "Paceline Men's Cloudstep Running Shoes (Grey and Neon)"
+    },
+    {
+      "src": "/images/products/cl-sho-001-2.svg",
+      "alt": "Paceline Men's Cloudstep Running Shoes (Grey and Neon) – key features"
+    }
+  ],
+  "CL-SHO-002": [
+    {
+      "src": "/images/products/cl-sho-002-1.svg",
+      "alt": "Paceline Women's Everyday Canvas Sneakers (White)"
+    },
+    {
+      "src": "/images/products/cl-sho-002-2.svg",
+      "alt": "Paceline Women's Everyday Canvas Sneakers (White) – key features"
+    }
+  ],
+  "CL-SPT-001": [
+    {
+      "src": "/images/products/cl-spt-001-1.svg",
+      "alt": "Paceline Men's Slim Track Pants (Navy)"
+    },
+    {
+      "src": "/images/products/cl-spt-001-2.svg",
+      "alt": "Paceline Men's Slim Track Pants (Navy) – key features"
+    }
+  ],
+  "CL-SPT-002": [
+    {
+      "src": "/images/products/cl-spt-002-1.svg",
+      "alt": "Paceline Women's High-Waist Yoga Leggings (Plum)"
+    },
+    {
+      "src": "/images/products/cl-spt-002-2.svg",
+      "alt": "Paceline Women's High-Waist Yoga Leggings (Plum) – key features"
+    }
+  ],
+  "CL-ACC-001": [
+    {
+      "src": "/images/products/cl-acc-001-1.svg",
+      "alt": "Hidecraft Men's Genuine Leather Bifold Wallet (Tan)"
+    },
+    {
+      "src": "/images/products/cl-acc-001-2.svg",
+      "alt": "Hidecraft Men's Genuine Leather Bifold Wallet (Tan) – key features"
+    }
+  ],
+  "CL-ACC-002": [
+    {
+      "src": "/images/products/cl-acc-002-1.svg",
+      "alt": "Solstice Unisex Polarized Aviator Sunglasses (Gold / Blue Gradient)"
+    },
+    {
+      "src": "/images/products/cl-acc-002-2.svg",
+      "alt": "Solstice Unisex Polarized Aviator Sunglasses (Gold / Blue Gradient) – key features"
+    }
+  ],
+  "GR-RIC-001": [
+    {
+      "src": "/images/products/gr-ric-001-1.svg",
+      "alt": "Annadhara Premium Basmati Rice (Extra Long Grain)"
+    },
+    {
+      "src": "/images/products/gr-ric-001-2.svg",
+      "alt": "Annadhara Premium Basmati Rice (Extra Long Grain) – key features"
+    }
+  ],
+  "GR-RIC-002": [
+    {
+      "src": "/images/products/gr-ric-002-1.svg",
+      "alt": "Annadhara Sona Masoori Raw Rice, 5 kg"
+    },
+    {
+      "src": "/images/products/gr-ric-002-2.svg",
+      "alt": "Annadhara Sona Masoori Raw Rice, 5 kg – key features"
+    }
+  ],
+  "GR-WHF-001": [
+    {
+      "src": "/images/products/gr-whf-001-1.svg",
+      "alt": "Annadhara Whole Wheat Chakki Atta"
+    },
+    {
+      "src": "/images/products/gr-whf-001-2.svg",
+      "alt": "Annadhara Whole Wheat Chakki Atta – key features"
+    }
+  ],
+  "GR-WHF-002": [
+    {
+      "src": "/images/products/gr-whf-002-1.svg",
+      "alt": "Annadhara Multigrain Atta, 5 kg"
+    },
+    {
+      "src": "/images/products/gr-whf-002-2.svg",
+      "alt": "Annadhara Multigrain Atta, 5 kg – key features"
+    }
+  ],
+  "GR-OIL-001": [
+    {
+      "src": "/images/products/gr-oil-001-1.svg",
+      "alt": "Sunveda Refined Sunflower Oil"
+    },
+    {
+      "src": "/images/products/gr-oil-001-2.svg",
+      "alt": "Sunveda Refined Sunflower Oil – key features"
+    }
+  ],
+  "GR-OIL-002": [
+    {
+      "src": "/images/products/gr-oil-002-1.svg",
+      "alt": "Sunveda Cold Pressed Groundnut Oil, 1 L"
+    },
+    {
+      "src": "/images/products/gr-oil-002-2.svg",
+      "alt": "Sunveda Cold Pressed Groundnut Oil, 1 L – key features"
+    }
+  ],
+  "GR-PUL-001": [
+    {
+      "src": "/images/products/gr-pul-001-1.svg",
+      "alt": "Desi Pantry Toor Dal (Arhar), 1 kg"
+    },
+    {
+      "src": "/images/products/gr-pul-001-2.svg",
+      "alt": "Desi Pantry Toor Dal (Arhar), 1 kg – key features"
+    }
+  ],
+  "GR-PUL-002": [
+    {
+      "src": "/images/products/gr-pul-002-1.svg",
+      "alt": "Desi Pantry Kabuli Chana (Bold), 1 kg"
+    },
+    {
+      "src": "/images/products/gr-pul-002-2.svg",
+      "alt": "Desi Pantry Kabuli Chana (Bold), 1 kg – key features"
+    }
+  ],
+  "GR-SUG-001": [
+    {
+      "src": "/images/products/gr-sug-001-1.svg",
+      "alt": "Desi Pantry Refined Sugar, 1 kg"
+    },
+    {
+      "src": "/images/products/gr-sug-001-2.svg",
+      "alt": "Desi Pantry Refined Sugar, 1 kg – key features"
+    }
+  ],
+  "GR-SUG-002": [
+    {
+      "src": "/images/products/gr-sug-002-1.svg",
+      "alt": "Desi Pantry Organic Jaggery Powder, 1 kg"
+    },
+    {
+      "src": "/images/products/gr-sug-002-2.svg",
+      "alt": "Desi Pantry Organic Jaggery Powder, 1 kg – key features"
+    }
+  ],
+  "GR-SLT-001": [
+    {
+      "src": "/images/products/gr-slt-001-1.svg",
+      "alt": "Desi Pantry Iodised Salt, 1 kg"
+    },
+    {
+      "src": "/images/products/gr-slt-001-2.svg",
+      "alt": "Desi Pantry Iodised Salt, 1 kg – key features"
+    }
+  ],
+  "GR-SLT-002": [
+    {
+      "src": "/images/products/gr-slt-002-1.svg",
+      "alt": "Desi Pantry Himalayan Pink Salt (Fine), 1 kg"
+    },
+    {
+      "src": "/images/products/gr-slt-002-2.svg",
+      "alt": "Desi Pantry Himalayan Pink Salt (Fine), 1 kg – key features"
+    }
+  ],
+  "GR-SPC-001": [
+    {
+      "src": "/images/products/gr-spc-001-1.svg",
+      "alt": "Saffron Trail Turmeric Powder, 200 g"
+    },
+    {
+      "src": "/images/products/gr-spc-001-2.svg",
+      "alt": "Saffron Trail Turmeric Powder, 200 g – key features"
+    }
+  ],
+  "GR-SPC-002": [
+    {
+      "src": "/images/products/gr-spc-002-1.svg",
+      "alt": "Saffron Trail Royal Garam Masala, 100 g"
+    },
+    {
+      "src": "/images/products/gr-spc-002-2.svg",
+      "alt": "Saffron Trail Royal Garam Masala, 100 g – key features"
+    }
+  ],
+  "GR-BIS-001": [
+    {
+      "src": "/images/products/gr-bis-001-1.svg",
+      "alt": "Crunchley Butter Cookies, 400 g"
+    },
+    {
+      "src": "/images/products/gr-bis-001-2.svg",
+      "alt": "Crunchley Butter Cookies, 400 g – key features"
+    }
+  ],
+  "GR-BIS-002": [
+    {
+      "src": "/images/products/gr-bis-002-1.svg",
+      "alt": "Crunchley Oat Digestive Biscuits, 250 g"
+    },
+    {
+      "src": "/images/products/gr-bis-002-2.svg",
+      "alt": "Crunchley Oat Digestive Biscuits, 250 g – key features"
+    }
+  ],
+  "GR-SNK-001": [
+    {
+      "src": "/images/products/gr-snk-001-1.svg",
+      "alt": "Chatpata Co. Aloo Bhujia, 400 g"
+    },
+    {
+      "src": "/images/products/gr-snk-001-2.svg",
+      "alt": "Chatpata Co. Aloo Bhujia, 400 g – key features"
+    }
+  ],
+  "GR-SNK-002": [
+    {
+      "src": "/images/products/gr-snk-002-1.svg",
+      "alt": "Chatpata Co. Kettle-Cooked Potato Chips — Peri Peri, 150 g"
+    },
+    {
+      "src": "/images/products/gr-snk-002-2.svg",
+      "alt": "Chatpata Co. Kettle-Cooked Potato Chips — Peri Peri, 150 g – key features"
+    }
+  ],
+  "GR-BEV-001": [
+    {
+      "src": "/images/products/gr-bev-001-1.svg",
+      "alt": "Leaf & Bean Assam CTC Tea, 500 g"
+    },
+    {
+      "src": "/images/products/gr-bev-001-2.svg",
+      "alt": "Leaf & Bean Assam CTC Tea, 500 g – key features"
+    }
+  ],
+  "GR-BEV-002": [
+    {
+      "src": "/images/products/gr-bev-002-1.svg",
+      "alt": "Leaf & Bean South Indian Filter Coffee (80:20), 500 g"
+    },
+    {
+      "src": "/images/products/gr-bev-002-2.svg",
+      "alt": "Leaf & Bean South Indian Filter Coffee (80:20), 500 g – key features"
+    }
+  ],
+  "HH-CLN-001": [
+    {
+      "src": "/images/products/hh-cln-001-1.svg",
+      "alt": "Shinewell Disinfectant Floor Cleaner — Lavender"
+    },
+    {
+      "src": "/images/products/hh-cln-001-2.svg",
+      "alt": "Shinewell Disinfectant Floor Cleaner — Lavender – key features"
+    }
+  ],
+  "HH-CLN-002": [
+    {
+      "src": "/images/products/hh-cln-002-1.svg",
+      "alt": "Shinewell Streak-Free Glass and Surface Cleaner Spray, 500 ml"
+    },
+    {
+      "src": "/images/products/hh-cln-002-2.svg",
+      "alt": "Shinewell Streak-Free Glass and Surface Cleaner Spray, 500 ml – key features"
+    }
+  ],
+  "HH-DET-001": [
+    {
+      "src": "/images/products/hh-det-001-1.svg",
+      "alt": "Freshora Matic Liquid Detergent (Front and Top Load)"
+    },
+    {
+      "src": "/images/products/hh-det-001-2.svg",
+      "alt": "Freshora Matic Liquid Detergent (Front and Top Load) – key features"
+    }
+  ],
+  "HH-DET-002": [
+    {
+      "src": "/images/products/hh-det-002-1.svg",
+      "alt": "Freshora Advanced Detergent Powder, 4 kg"
+    },
+    {
+      "src": "/images/products/hh-det-002-2.svg",
+      "alt": "Freshora Advanced Detergent Powder, 4 kg – key features"
+    }
+  ],
+  "HH-KIT-001": [
+    {
+      "src": "/images/products/hh-kit-001-1.svg",
+      "alt": "Rasoi Craft Non-Stick Granite Kadai with Glass Lid, 24 cm"
+    },
+    {
+      "src": "/images/products/hh-kit-001-2.svg",
+      "alt": "Rasoi Craft Non-Stick Granite Kadai with Glass Lid, 24 cm – key features"
+    }
+  ],
+  "HH-KIT-002": [
+    {
+      "src": "/images/products/hh-kit-002-1.svg",
+      "alt": "Rasoi Craft Stainless Steel Pressure Cooker, 3 L"
+    },
+    {
+      "src": "/images/products/hh-kit-002-2.svg",
+      "alt": "Rasoi Craft Stainless Steel Pressure Cooker, 3 L – key features"
+    }
+  ],
+  "HH-STO-001": [
+    {
+      "src": "/images/products/hh-sto-001-1.svg",
+      "alt": "Storewell Airtight Modular Kitchen Containers (Set of 6)"
+    },
+    {
+      "src": "/images/products/hh-sto-001-2.svg",
+      "alt": "Storewell Airtight Modular Kitchen Containers (Set of 6) – key features"
+    }
+  ],
+  "HH-STO-002": [
+    {
+      "src": "/images/products/hh-sto-002-1.svg",
+      "alt": "Storewell Glass Storage Jars with Bamboo Lids (Set of 3)"
+    },
+    {
+      "src": "/images/products/hh-sto-002-2.svg",
+      "alt": "Storewell Glass Storage Jars with Bamboo Lids (Set of 3) – key features"
+    }
+  ],
+  "HH-BTH-001": [
+    {
+      "src": "/images/products/hh-bth-001-1.svg",
+      "alt": "AquaNest Ceramic Soap Dispenser, 350 ml (Matte Sage)"
+    },
+    {
+      "src": "/images/products/hh-bth-001-2.svg",
+      "alt": "AquaNest Ceramic Soap Dispenser, 350 ml (Matte Sage) – key features"
+    }
+  ],
+  "HH-BTH-002": [
+    {
+      "src": "/images/products/hh-bth-002-1.svg",
+      "alt": "AquaNest Premium Cotton Bath Towels (Pack of 2)"
+    },
+    {
+      "src": "/images/products/hh-bth-002-2.svg",
+      "alt": "AquaNest Premium Cotton Bath Towels (Pack of 2) – key features"
+    }
+  ],
+  "HH-DEC-001": [
+    {
+      "src": "/images/products/hh-dec-001-1.svg",
+      "alt": "Kalakriti Handwoven Cotton Cushion Covers, 16 × 16 in (Set of 5)"
+    },
+    {
+      "src": "/images/products/hh-dec-001-2.svg",
+      "alt": "Kalakriti Handwoven Cotton Cushion Covers, 16 × 16 in (Set of 5) – key features"
+    }
+  ],
+  "HH-DEC-002": [
+    {
+      "src": "/images/products/hh-dec-002-1.svg",
+      "alt": "Kalakriti Minimalist Silent Wall Clock, 12 in (Walnut)"
+    },
+    {
+      "src": "/images/products/hh-dec-002-2.svg",
+      "alt": "Kalakriti Minimalist Silent Wall Clock, 12 in (Walnut) – key features"
+    }
+  ],
+  "HH-PRC-001": [
+    {
+      "src": "/images/products/hh-prc-001-1.svg",
+      "alt": "Herbaleaf Aloe and Neem Herbal Shampoo, 340 ml"
+    },
+    {
+      "src": "/images/products/hh-prc-001-2.svg",
+      "alt": "Herbaleaf Aloe and Neem Herbal Shampoo, 340 ml – key features"
+    }
+  ],
+  "HH-PRC-002": [
+    {
+      "src": "/images/products/hh-prc-002-1.svg",
+      "alt": "Herbaleaf Clove and Mint Herbal Toothpaste, 150 g (Pack of 2)"
+    },
+    {
+      "src": "/images/products/hh-prc-002-2.svg",
+      "alt": "Herbaleaf Clove and Mint Herbal Toothpaste, 150 g (Pack of 2) – key features"
+    }
+  ],
+  "HH-TIS-001": [
+    {
+      "src": "/images/products/hh-tis-001-1.svg",
+      "alt": "Softella 3-Ply Facial Tissue Box (Pack of 4 × 100 Pulls)"
+    },
+    {
+      "src": "/images/products/hh-tis-001-2.svg",
+      "alt": "Softella 3-Ply Facial Tissue Box (Pack of 4 × 100 Pulls) – key features"
+    }
+  ],
+  "HH-TIS-002": [
+    {
+      "src": "/images/products/hh-tis-002-1.svg",
+      "alt": "Softella 2-Ply Quilted Toilet Rolls (Pack of 10)"
+    },
+    {
+      "src": "/images/products/hh-tis-002-2.svg",
+      "alt": "Softella 2-Ply Quilted Toilet Rolls (Pack of 10) – key features"
+    }
+  ],
+  "HH-LGT-001": [
+    {
+      "src": "/images/products/hh-lgt-001-1.svg",
+      "alt": "Glowmate 9W LED Bulb, B22 Cool Daylight (Pack of 4)"
+    },
+    {
+      "src": "/images/products/hh-lgt-001-2.svg",
+      "alt": "Glowmate 9W LED Bulb, B22 Cool Daylight (Pack of 4) – key features"
+    }
+  ],
+  "HH-LGT-002": [
+    {
+      "src": "/images/products/hh-lgt-002-1.svg",
+      "alt": "Glowmate Warm White Fairy String Lights, 10 m (100 LEDs)"
+    },
+    {
+      "src": "/images/products/hh-lgt-002-2.svg",
+      "alt": "Glowmate Warm White Fairy String Lights, 10 m (100 LEDs) – key features"
+    }
+  ],
+  "HH-UTL-001": [
+    {
+      "src": "/images/products/hh-utl-001-1.svg",
+      "alt": "HandyHome 4+1 Surge Protector Extension Board, 2 m"
+    },
+    {
+      "src": "/images/products/hh-utl-001-2.svg",
+      "alt": "HandyHome 4+1 Surge Protector Extension Board, 2 m – key features"
+    }
+  ],
+  "HH-UTL-002": [
+    {
+      "src": "/images/products/hh-utl-002-1.svg",
+      "alt": "HandyHome Stainless Steel Pedal Dustbin, 12 L"
+    },
+    {
+      "src": "/images/products/hh-utl-002-2.svg",
+      "alt": "HandyHome Stainless Steel Pedal Dustbin, 12 L – key features"
+    }
+  ]
+}

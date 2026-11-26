@@ -1,0 +1,10 @@
+# Never upload local secrets, the local database or local uploads.
+# Leading slashes anchor folders to the project root (src/lib/data and src/data must be uploaded).
+.env*
+!.env.example
+/data/
+/storage/
+/.claude/
+/.next/
+/node_modules/
+*.tsbuildinfo
